@@ -5,18 +5,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/alphadevs.tech.ico",
     "slug": "alpha-devs",
     "status": "down",
-    "uptime": "31.92%",
+    "uptime": "31.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 95,
-    "timeDay": 155,
+    "time": 94,
+    "timeDay": 64,
     "timeWeek": 82,
-    "timeMonth": 96,
-    "timeYear": 95,
+    "timeMonth": 94,
+    "timeYear": 94,
     "dailyMinutesDown": {
-      "2026-12-02": 1235,
+      "2026-12-04": 10,
+      "2026-12-03": 1440,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -378,9 +380,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -389,18 +389,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.alphadevs.tech.ico",
     "slug": "www-alpha-devs",
     "status": "down",
-    "uptime": "31.93%",
+    "uptime": "31.92%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 95,
-    "timeDay": 174,
-    "timeWeek": 103,
+    "timeDay": 63,
+    "timeWeek": 108,
     "timeMonth": 87,
     "timeYear": 95,
     "dailyMinutesDown": {
-      "2026-12-02": 1236,
+      "2026-12-04": 10,
+      "2026-12-03": 1440,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -762,9 +764,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -777,14 +777,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 1500,
-    "timeDay": 1136,
-    "timeWeek": 996,
-    "timeMonth": 981,
-    "timeYear": 1343,
+    "uptimeYear": "100.00%",
+    "time": 1498,
+    "timeDay": 1153,
+    "timeWeek": 1039,
+    "timeMonth": 986,
+    "timeYear": 1338,
     "dailyMinutesDown": {
-      "2025-12-03": 21,
       "2026-08-19": 22
     }
   },
@@ -794,7 +793,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.hack2skill.com.ico",
     "slug": "www-h2s",
     "status": "down",
-    "uptime": "11.95%",
+    "uptime": "11.94%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -805,7 +804,9 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1236,
+      "2026-12-04": 10,
+      "2026-12-03": 1440,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -1167,9 +1168,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-05": 1440
     }
   }
 ]

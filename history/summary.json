@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/alphadevs.tech.ico",
     "slug": "alpha-devs",
     "status": "down",
-    "uptime": "31.56%",
+    "uptime": "31.54%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 89,
-    "timeDay": 49,
-    "timeWeek": 93,
-    "timeMonth": 76,
-    "timeYear": 89,
+    "time": 90,
+    "timeDay": 149,
+    "timeWeek": 95,
+    "timeMonth": 78,
+    "timeYear": 90,
     "dailyMinutesDown": {
-      "2026-12-25": 299,
+      "2026-12-26": 298,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -379,8 +380,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -389,18 +389,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.alphadevs.tech.ico",
     "slug": "www-alpha-devs",
     "status": "down",
-    "uptime": "31.57%",
+    "uptime": "31.56%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 96,
-    "timeDay": 248,
-    "timeWeek": 120,
-    "timeMonth": 100,
-    "timeYear": 96,
+    "time": 97,
+    "timeDay": 117,
+    "timeWeek": 119,
+    "timeMonth": 104,
+    "timeYear": 97,
     "dailyMinutesDown": {
-      "2026-12-25": 299,
+      "2026-12-26": 298,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -763,8 +764,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -778,11 +778,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1460,
-    "timeDay": 1061,
-    "timeWeek": 1041,
-    "timeMonth": 1053,
-    "timeYear": 1286,
+    "time": 1458,
+    "timeDay": 1106,
+    "timeWeek": 1027,
+    "timeMonth": 1061,
+    "timeYear": 1283,
     "dailyMinutesDown": {
       "2026-08-19": 22
     }
@@ -804,7 +804,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-25": 299,
+      "2026-12-26": 298,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -1167,8 +1168,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   }
 ]
